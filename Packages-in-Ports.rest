@@ -1,0 +1,69 @@
+Revision of the ports in August 2022
+====================================
+
+====================== ================ =============== ========================== =================
+Package                Version in ports Current version Remark                     Quick Test X86_64
+====================== ================ =============== ========================== =================
+archive/zunearc        1.6              1.6             OK
+audio/abcm2ps          8.14.13          8.14.13         OK
+audio/freepats         20060219         20060219        OK
+audio/milkytracker     0.90.86          1.03.00         Current version needs SDL2 OK
+devel/bwbasic          3.20             3.20            OK
+devel/cbmbasic
+devel/cflow
+devel/ctags
+emulation/dosbox
+emulation/residualvm
+emulation/scummvm
+emulation/vbam
+emulation/vice
+filetool/zaphod
+game/abuse
+game/arx
+game/biniax2
+game/blobwars
+game/bugsquish
+game/circuslinux
+game/defendguin
+game/gemdropx
+game/gnujump
+game/gnurobbo
+game/hurrican
+game/interlogic
+game/kobodl
+game/koules
+game/lmarbles
+game/ltris
+game/madbomber
+game/magnetic
+game/multipuzzle
+game/naev
+game/penguincommand
+game/pushover
+game/rocksndiamonds
+game/sdlscavenger
+game/vectoroids
+game/wormwars
+game/xpired
+graphics/grafx2
+graphics/lodepaint
+graphics/potrace
+graphics/zunebrot      0.2              0.2                                        OK
+graphics/zunepaint     0.15             0.15                                       Glitches in Paint Mode
+graphics/zuneview      0.41             0.41                                       OK
+library/boost
+library/glew
+library/libzip
+library/mpeg
+library/xz
+office/muibase
+print/a2ps
+scientific/mathomatic
+scientific/mathx
+text/annotate
+text/antiword
+text/gocr
+text/polyglotman
+text/vim               8.2.4291         8.2.4291                                   Crashing
+video/screenrecorder
+====================== ================ =============== ========================== =================
